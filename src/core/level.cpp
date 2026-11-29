@@ -1,6 +1,4 @@
 #include "level.h"
-#include "util.h"
-#include "level.h"
 #include "physics.h"
 #include "util.h"
 #include <cstdio>
